@@ -1,7 +1,7 @@
 #include<stdio.h>           //header file
 #include<conio.h>
 void main()                 //function
-{	/*Program to convert dollars into Rs.*/
+{	/*Program to convert Rs to Dollars.*/
 	int a,b;
 	clrscr();
 	printf(" Enter the number of Rupees ");
